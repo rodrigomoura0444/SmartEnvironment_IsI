@@ -1,0 +1,6 @@
+@SmartEnvironment.API_HostAddress = http://localhost:5228
+
+GET {{SmartEnvironment.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
